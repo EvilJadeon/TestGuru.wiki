@@ -1,1 +1,1 @@
-![](https://github.com/EvilJadeon/TestGuru/blob/assotiations/TestGuru.drawio.png)
+https://github.com/EvilJadeon/TestGuru/blob/assotiations/TestGuru.drawio-2.png
